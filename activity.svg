@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" font-family="Segoe UI,Arial,sans-serif">
+<rect width="800" height="260" rx="12" fill="#0d1117"/>
+<text x="50" y="38" fill="#e6edf3" font-size="18" font-weight="bold">My activity: last 30 days</text>
+<text x="770" y="38" fill="#8b949e" font-size="14" text-anchor="end">28 contributions</text>
+<line x1="50" x2="770" y1="210.0" y2="210.0" stroke="#21262d"/>
+<text x="40" y="214.0" fill="#8b949e" font-size="11" text-anchor="end">0</text>
+<line x1="50" x2="770" y1="147.8" y2="147.8" stroke="#21262d"/>
+<text x="40" y="151.8" fill="#8b949e" font-size="11" text-anchor="end">4</text>
+<line x1="50" x2="770" y1="70.0" y2="70.0" stroke="#21262d"/>
+<text x="40" y="74.0" fill="#8b949e" font-size="11" text-anchor="end">9</text>
+<polygon points="50,210 50.0,210.0 74.8,210.0 99.7,210.0 124.5,210.0 149.3,210.0 174.1,163.3 199.0,210.0 223.8,210.0 248.6,210.0 273.4,178.9 298.3,210.0 323.1,194.4 347.9,70.0 372.8,163.3 397.6,210.0 422.4,210.0 447.2,210.0 472.1,210.0 496.9,210.0 521.7,210.0 546.6,210.0 571.4,210.0 596.2,210.0 621.0,210.0 645.9,194.4 670.7,210.0 695.5,210.0 720.3,210.0 745.2,210.0 770.0,70.0 770.0,210" fill="#2f81f7" opacity="0.2"/>
+<polyline points="50.0,210.0 74.8,210.0 99.7,210.0 124.5,210.0 149.3,210.0 174.1,163.3 199.0,210.0 223.8,210.0 248.6,210.0 273.4,178.9 298.3,210.0 323.1,194.4 347.9,70.0 372.8,163.3 397.6,210.0 422.4,210.0 447.2,210.0 472.1,210.0 496.9,210.0 521.7,210.0 546.6,210.0 571.4,210.0 596.2,210.0 621.0,210.0 645.9,194.4 670.7,210.0 695.5,210.0 720.3,210.0 745.2,210.0 770.0,70.0" fill="none" stroke="#2f81f7" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="50.0" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="74.8" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="99.7" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="124.5" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="149.3" cy="210.0" r="3" fill="#79c0ff"/>
+<text x="149.3" y="235" fill="#8b949e" font-size="11" text-anchor="middle">12-01</text>
+<circle cx="174.1" cy="163.3" r="3" fill="#79c0ff"/>
+<circle cx="199.0" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="223.8" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="248.6" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="273.4" cy="178.9" r="3" fill="#79c0ff"/>
+<text x="273.4" y="235" fill="#8b949e" font-size="11" text-anchor="middle">12-06</text>
+<circle cx="298.3" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="323.1" cy="194.4" r="3" fill="#79c0ff"/>
+<circle cx="347.9" cy="70.0" r="3" fill="#79c0ff"/>
+<circle cx="372.8" cy="163.3" r="3" fill="#79c0ff"/>
+<circle cx="397.6" cy="210.0" r="3" fill="#79c0ff"/>
+<text x="397.6" y="235" fill="#8b949e" font-size="11" text-anchor="middle">12-11</text>
+<circle cx="422.4" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="447.2" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="472.1" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="496.9" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="521.7" cy="210.0" r="3" fill="#79c0ff"/>
+<text x="521.7" y="235" fill="#8b949e" font-size="11" text-anchor="middle">12-16</text>
+<circle cx="546.6" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="571.4" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="596.2" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="621.0" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="645.9" cy="194.4" r="3" fill="#79c0ff"/>
+<text x="645.9" y="235" fill="#8b949e" font-size="11" text-anchor="middle">12-21</text>
+<circle cx="670.7" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="695.5" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="720.3" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="745.2" cy="210.0" r="3" fill="#79c0ff"/>
+<circle cx="770.0" cy="70.0" r="3" fill="#79c0ff"/>
+<text x="770.0" y="235" fill="#8b949e" font-size="11" text-anchor="middle">12-26</text>
+</svg>
