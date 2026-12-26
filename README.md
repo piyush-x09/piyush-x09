@@ -64,8 +64,9 @@ I'm putting most of my energy into CP right now: solving problems regularly, tak
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=piyush-x09&theme=github_dark" width="100%" alt="GitHub profile summary" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyush-x09/piyush-x09/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/piyush-x09/piyush-x09/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
+  <!-- <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/piyush-x09/piyush-x09/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/piyush-x09/piyush-x09/output/snake.svg" width="100%" alt="Snake eating my contribution graph" /> -->
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D graph of my GitHub contributions" />
 </picture>
 
 </div>
