@@ -46,7 +46,7 @@ I'm putting most of my energy into CP right now: solving problems regularly, tak
  
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=piyush-x09&theme=github_dark" width="100%" alt="GitHub profile summary" />
  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=piyush-x09&theme=github-compact&hide_border=true" width="100%" alt="My GitHub activity graph" />
+<img src="./activity.svg" width="100%" alt="My GitHub activity in the last 30 days" />
  
 </div>
  
