@@ -3,6 +3,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Piyush%20Tanti&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CSE%20(AI-ML)%20%7C%20TMSL%20'30%20%7C%20Kolkata&descAlignY=58" width="100%" alt="Piyush Tanti, CSE AI-ML, TMSL 2030, Kolkata" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Focused+on+Competitive+Programming;Building+with+Django+and+DRF;Working+towards+AI%2FML+Engineering" alt="Focused on competitive programming, building with Django and DRF, working towards AI/ML engineering" />
+### 📈 Activity
+
+![My GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=piyush-x09&theme=github-compact&hide_border=true)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyush-tanti9/)
 
